@@ -33,10 +33,13 @@ oc get route -n open-webui
 
 | File | Purpose |
 |------|---------|
+| `namespace.yaml` | Creates `open-webui` namespace |
 | `configmap.yaml` | Feature toggles, API settings, offline config |
-| `deployment.yaml` | Container resources, image tag |
-| `pvc.yaml` | Storage size (default: 2Gi) |
-| `route.yaml` | External hostname |
+| `deployment.yaml` | Container spec, resources, image tag |
+| `service.yaml` | ClusterIP service for internal routing |
+| `route.yaml` | OpenShift route for external access |
+| `pvc.yaml` | Persistent storage (default: 2Gi) |
+| `kustomization.yaml` | Kustomize configuration |
 
 ## Cleanup
 
