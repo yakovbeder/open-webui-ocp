@@ -4,12 +4,8 @@ kind: Kustomization
 namespace: open-webui
 
 resources:
-  - namespace.yaml
-  - pvc.yaml
   - configmap.yaml
-  - deployment.yaml
-  - service.yaml
-  - route.yaml
+  - open-webui.yaml
 
 labels:
   - pairs:
